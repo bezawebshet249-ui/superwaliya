@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ዋልያ አካዳሚ - ጎንደር (Walya Academy)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@300;400;700&display=swap');
+        body { font-family: 'Noto Sans Ethiopic', sans-serif; scroll-behavior: smooth; }
+        .glass-effect { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(10px); }
+        .hero-gradient { background: linear-gradient(rgba(30, 58, 138, 0.8), rgba(30, 58, 138, 0.8)), url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&q=80&w=1200'); background-size: cover; background-position: center; }
+        .puzzle-tile {
+            aspect-ratio: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            font-weight: bold;
+            background: white;
+            color: #1e3a8a;
+            border: 2px solid #3b82f6;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: all 0.2s;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+        .puzzle-tile:hover { transform: scale(1.05); background: #eff6ff; }
+        .empty { background: #cbd5e1; border: 2px dashed #94a3b8; box-shadow: none; cursor: default; }
+        .news-card:hover { transform: translateY(-5px); transition: 0.3s ease; }
+    </style>
+</head>
+<body class="bg-slate-50 text-gray-900">
+
+    <!-- Navbar -->
+    <nav class="glass-effect shadow-md sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 md:px-6 py-3 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="bg-blue-800 p-2 rounded-lg text-white">
+                    <i class="fas fa-graduation-cap text-xl"></i>
+                </div>
+                <div>
+                    <h1 class="text-xl font-bold text-blue-900 leading-none">ዋልያ አካዳሚ</h1>
+                    <span class="text-[10px] uppercase tracking-widest text-blue-600 font-bold">Gondar, Ethiopia</span>
+                </div>
+            </div>
+            <div class="hidden md:flex gap-6 text-sm font-semibold text-gray-600">
+                <a href="#about" class="hover:text-blue-700">ስለ እኛ</a>
+                <a href="#news" class="hover:text-blue-700">ዜናዎች</a>
+                <a href="#clubs" class="hover:text-blue-700">ክለቦች</a>
+                <a href="#game" class="hover:text-blue-700">IQ ጨዋታ</a>
+            </div>
+            <div class="flex gap-2">
+                <a href="https://bebok.webflow.io" target="_blank" class="bg-blue-700 text-white px-4 py-2 rounded-full text-xs font-bold hover:bg-blue-800 transition">Bebok Web</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-gradient text-white py-20 px-6 text-center">
+        <div class="max-w-3xl mx-auto space-y-6">
+            <h2 class="text-4xl md:text-5xl font-bold">የነገዎቹን መሪዎች ዛሬ እንገነባለን!</h2>
+            <p class="text-lg opacity-90">በጎንደር ከተማ ጥራት ያለው ትምህርት በማቅረብ ግንባር ቀደም የሆነው ዋልያ አካዳሚ በ2018 ዓ.ም አዲስ ምዕራፍ ጀምሯል።</p>
+            <div class="flex justify-center gap-4">
+                <a href="#about" class="bg-white text-blue-900 px-8 py-3 rounded-full font-bold shadow-lg">ተጨማሪ ያንብቡ</a>
+                <a href="#game" class="bg-yellow-400 text-blue-900 px-8 py-3 rounded-full font-bold shadow-lg">እንቆቅልሽ ይፍቱ</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 py-16 space-y-24">
+        
+        <!-- About Section -->
+        <section id="about" class="grid md:grid-cols-2 gap-12 items-center">
+            <div class="order-2 md:order-1 relative">
+                <div class="absolute -top-4 -left-4 w-24 h-24 bg-blue-100 rounded-full mix-blend-multiply filter blur-xl opacity-70"></div>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn1WpriDFPLEIcKW5u5ejWXjxzeig3_Y-xjpD0l0oS99lm9x4NB3v2DbXP&s=10" 
+                     alt="[የዋልያ ምስል]" 
+                     class="rounded-3xl shadow-2xl relative z-10 border-8 border-white w-full h-auto object-cover">
+                <div class="absolute bottom-4 right-4 bg-white p-4 rounded-2xl shadow-lg z-20 flex items-center gap-3">
+                    <div class="text-3xl font-bold text-blue-600">0%</div>
+                    <div class="text-[10px] font-bold text-gray-500 uppercase">ውድቀት በ2018<br>1ኛው ወሰነ ትምህርት</div>
+                </div>
+            </div>
+            <div class="order-1 md:order-2 space-y-6">
+                <span class="text-blue-600 font-bold uppercase tracking-widest text-sm">ስለ ዋልያ አካዳሚ</span>
+                <h2 class="text-3xl font-bold text-slate-900">የልህቀት እና የጥራት ማዕከል</h2>
+                <p class="text-gray-600 leading-relaxed italic border-l-4 border-blue-600 pl-4">
+                    "የትምህርት ጥራት ለሀገር እድገት መሰረት ነው! እኛ በ2018 ዓ.ም የምናስተምረው እውቀትን ብቻ ሳይሆን ስነ-ምግባርን ጭምር ነው።" 
+                    <br><span class="font-bold text-blue-900 not-italic">— ዳይሬክተር ተስፋዬ</span>
+                </p>
+                <p class="text-gray-600">
+                    ዋልያ አካዳሚ በጎንደር ከተማ ቀበሌ 18 የሚገኝ ሲሆን፣ በላቀ የትምህርት አሰጣጡና በተማሪዎቹ ውጤታማነት ይታወቃል። በ2018 ዓ.ም በተጠናቀቀው የ1ኛው ሴሚስተር ውጤት ምንም ተማሪ አለመውደቁ ለጥረታችን ምስክር ነው።
+                </p>
+            </div>
+        </section>
+
+        <!-- Clubs Section -->
+        <section id="clubs" class="bg-slate-900 rounded-[3rem] p-10 text-white overflow-hidden relative">
+            <div class="absolute top-0 right-0 opacity-10">
+                <i class="fas fa-futbol text-[15rem] -mr-20 -mt-20"></i>
+            </div>
+            <div class="relative z-10 grid md:grid-cols-2 gap-10 items-center">
+                <div class="space-y-6">
+                    <h3 class="text-3xl font-bold">የትምህርት ቤቱ ክለቦች (2018)</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-4">
+                            <div class="bg-blue-600 p-3 rounded-lg"><i class="fas fa-microscope"></i></div>
+                            <div>
+                                <h5 class="font-bold">የሳይንስ ክለብ</h5>
+                                <p class="text-sm opacity-70">ተማሪዎች በ2018 አዳዲስ የፈጠራ ስራዎችን የሚሞክሩበት።</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4 bg-blue-800/50 p-4 rounded-2xl border border-blue-700">
+                            <div class="bg-yellow-500 p-3 rounded-lg text-blue-900"><i class="fas fa-trophy"></i></div>
+                            <div>
+                                <h5 class="font-bold text-yellow-400 italic">Waliya Football League 🏆</h5>
+                                <p class="text-sm">የዋልያ ስፖርታዊ ቡድን በሊጉ የ **5A** ዋንጫ ባለቤት መሆኑን በደስታ እናበስራለን!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&q=80&w=400" class="rounded-2xl h-40 w-full object-cover" alt="[የተማሪዎች ስብሰባ]">
+                    <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&q=80&w=400" class="rounded-2xl h-40 w-full object-cover mt-8" alt="[የእግር ኳስ ሜዳ]">
+                </div>
+            </div>
+        </section>
+
+        <!-- IQ Puzzle Game -->
+        <section id="game" class="bg-blue-600 rounded-[3rem] py-16 px-6 text-white shadow-2xl relative">
+            <div class="max-w-md mx-auto text-center space-y-6">
+                <div class="inline-block bg-blue-500 px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest">አእምሮዎን ያነቃቁ</div>
+                <h3 class="text-3xl font-bold">የዋልያ IQ እንቆቅልሽ (2018)</h3>
+                <p id="win-msg" class="text-yellow-300 font-bold hidden animate-bounce bg-blue-800 p-3 rounded-xl mb-4">
+                    <i class="fas fa-trophy mr-2"></i> ድንቅ ነው! የ2018 ዓ.ም ፈታኙን እንቆቅልሽ ፈተዋል!
+                </p>
+                <div id="puzzle-grid" class="grid grid-cols-3 gap-3 w-72 mx-auto bg-blue-700 p-4 rounded-2xl shadow-inner">
+                </div>
+                <button onclick="shufflePuzzle()" class="bg-yellow-400 text-blue-900 px-8 py-3 rounded-full font-bold hover:scale-105 transition transform mt-4">
+                    <i class="fas fa-random mr-2"></i> ጨዋታውን ጀምር
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t pt-16 pb-8">
+        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-10">
+            <div class="space-y-4">
+                <h4 class="font-bold text-blue-900 text-xl">ዋልያ አካዳሚ</h4>
+                <p class="text-gray-500 text-sm italic">"ለታላቅነት እንተጋለን!"</p>
+            </div>
+            <div>
+                <h4 class="font-bold text-gray-800 mb-4">ፈጣን ሊንኮች</h4>
+                <ul class="text-gray-500 text-sm space-y-2">
+                    <li><a href="#about" class="hover:text-blue-600">ስለ እኛ</a></li>
+                    <li><a href="https://bebok.webflow.io" target="_blank" class="hover:text-blue-600">Bebok Web</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-gray-800 mb-4">አድራሻ</h4>
+                <p class="text-gray-500 text-sm">ጎንደር ከተማ፣ ቀበሌ 18</p>
+                <p class="text-blue-600 font-bold mt-2">info@walya-academy.edu</p>
+            </div>
+        </div>
+        
+        <!-- Bemnet Zelalem Credits -->
+        <div class="text-center mt-16 pt-8 border-t">
+            <p class="text-gray-400 text-[10px] uppercase tracking-widest mb-2">© 2018 ዋልያ አካዳሚ</p>
+            <div class="inline-flex items-center gap-2 bg-blue-50 px-4 py-2 rounded-full border border-blue-100">
+                <span class="text-xs text-gray-500">ተገንብቶ የቀረበው በ፦</span>
+                <span class="text-sm font-bold text-blue-700 italic underline decoration-yellow-400">Bemnet Zelalem</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        let tiles = [1, 2, 3, 4, 5, 6, 7, 8, null];
+        const grid = document.getElementById('puzzle-grid');
+        const winMsg = document.getElementById('win-msg');
+
+        function render() {
+            grid.innerHTML = '';
+            tiles.forEach((tile, idx) => {
+                const btn = document.createElement('div');
+                btn.className = `puzzle-tile ${tile === null ? 'empty' : ''}`;
+                btn.textContent = tile || '';
+                if (tile !== null) btn.onclick = () => move(idx);
+                grid.appendChild(btn);
+            });
+            check();
+        }
+
+        function move(idx) {
+            const emptyIdx = tiles.indexOf(null);
+            const isAdj = [idx-1, idx+1, idx-3, idx+3].includes(emptyIdx);
+            const sameRow = Math.floor(idx/3) === Math.floor(emptyIdx/3);
+            const sameCol = idx%3 === emptyIdx%3;
+            if (isAdj && (sameRow || sameCol)) {
+                [tiles[idx], tiles[emptyIdx]] = [tiles[emptyIdx], tiles[idx]];
+                render();
+            }
+        }
+
+        function shufflePuzzle() {
+            winMsg.classList.add('hidden');
+            tiles = [1, 2, 3, 4, 5, 6, 7, 8, null];
+            for(let i=0; i<100; i++) {
+                const emptyIdx = tiles.indexOf(null);
+                const adj = [];
+                if(emptyIdx%3 > 0) adj.push(emptyIdx-1);
+                if(emptyIdx%3 < 2) adj.push(emptyIdx+1);
+                if(emptyIdx > 2) adj.push(emptyIdx-3);
+                if(emptyIdx < 6) adj.push(emptyIdx+3);
+                const moveIdx = adj[Math.floor(Math.random()*adj.length)];
+                [tiles[emptyIdx], tiles[moveIdx]] = [tiles[moveIdx], tiles[emptyIdx]];
+            }
+            render();
+        }
+
+        function check() {
+            const win = tiles.every((t, i) => t === (i === 8 ? null : i + 1));
+            if (win && grid.children.length > 0) {
+                winMsg.classList.remove('hidden');
+            }
+        }
+        window.onload = render;
+    </script>
+</body>
+</html>
